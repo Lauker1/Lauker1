@@ -1,6 +1,6 @@
 # Hi, I'm Laura Villar 👋
 
-Platform Integration & Observability Engineer with nearly ten years of experience in telecommunications, specialized in platform integration, observability, and critical infrastructure monitoring. Currently expanding my expertise into Artificial Intelligence, Big Data, and Cloud Computing.
+Platform Integration & Observability professional with nearly ten years of experience in telecommunications, specialized in platform integration, observability, and critical infrastructure monitoring. Currently expanding my expertise into Artificial Intelligence, Big Data, and Cloud Computing.
 
 ## 👩‍💻 About Me
 
